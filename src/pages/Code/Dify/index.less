@@ -1,0 +1,251 @@
+.dify-container {
+  display: flex;
+  height: calc(100vh - 120px);
+  overflow: hidden;
+}
+
+/* 左侧组件库 */
+.left-panel {
+  width: 250px;
+  background-color: #f5f5f5;
+  border-right: 1px solid #e8e8e8;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.left-panel h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.node-library {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.node-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  background-color: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 6px;
+  cursor: grab;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 5%);
+}
+
+.node-item:hover {
+  border-color: #1890ff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 10%);
+  transform: translateY(-2px);
+}
+
+.node-item:active {
+  cursor: grabbing;
+}
+
+.node-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #fff;
+}
+
+.node-icon.start {
+  background-color: #52c41a;
+}
+
+.node-icon.llm {
+  background-color: #1890ff;
+}
+
+.node-icon.condition {
+  background-color: #faad14;
+}
+
+.node-name {
+  font-size: 14px;
+  color: #333;
+}
+
+/* 中间画布区域 */
+.center-panel {
+  flex: 1;
+  position: relative;
+  background-color: #fafafa;
+}
+
+/* 右侧属性面板 */
+.right-panel {
+  width: 300px;
+  background-color: #f5f5f5;
+  border-left: 1px solid #e8e8e8;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.right-panel h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.node-properties {
+  background-color: #fff;
+  border-radius: 6px;
+  padding: 15px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 5%);
+}
+
+.property-group {
+  margin-bottom: 15px;
+}
+
+.property-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+.property-group span {
+  display: block;
+  font-size: 14px;
+  color: #333;
+  background-color: #f5f5f5;
+  padding: 8px 12px;
+  border-radius: 4px;
+  border: 1px solid #e8e8e8;
+}
+
+.no-selection {
+  background-color: #fff;
+  border-radius: 6px;
+  padding: 30px;
+  text-align: center;
+  color: #999;
+  font-size: 14px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 5%);
+}
+
+/* 自定义节点样式 */
+.start-node {
+  background-color: #52c41a;
+  color: #fff;
+  border-radius: 6px;
+  padding: 15px;
+  width: 180px;
+  box-shadow: 0 4px 8px rgba(82, 196, 26, 20%);
+}
+
+.start-node .node-header {
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.start-node .node-content {
+  font-size: 12px;
+  opacity: 0.9;
+  text-align: center;
+}
+
+.llm-node {
+  background-color: #1890ff;
+  color: #fff;
+  border-radius: 6px;
+  padding: 15px;
+  width: 200px;
+  box-shadow: 0 4px 8px rgba(24, 144, 255, 20%);
+}
+
+.llm-node .node-header {
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.llm-node .node-content {
+  font-size: 12px;
+  opacity: 0.9;
+  margin-bottom: 10px;
+}
+
+.llm-node .model-select {
+  margin-top: 10px;
+  font-size: 12px;
+}
+
+.condition-node {
+  background-color: #faad14;
+  color: #fff;
+  border-radius: 6px;
+  padding: 15px;
+  width: 200px;
+  box-shadow: 0 4px 8px rgba(250, 173, 20, 20%);
+}
+
+.condition-node .node-header {
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.condition-node .node-content {
+  font-size: 12px;
+  opacity: 0.9;
+  margin-bottom: 10px;
+}
+
+.condition-node .condition-input {
+  margin-top: 10px;
+  font-size: 12px;
+}
+
+/* React Flow 样式覆盖 */
+.react-flow__node {
+  cursor: pointer;
+}
+
+.react-flow__handle {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #fff;
+  border: 2px solid #1890ff;
+}
+
+.react-flow__handle.source {
+  right: -5px;
+}
+
+.react-flow__handle.target {
+  left: -5px;
+}
+
+.react-flow__edge-path {
+  stroke-width: 2;
+}
+
+.react-flow__edge.selected .react-flow__edge-path {
+  stroke: #1890ff;
+  stroke-width: 3;
+}
+
+.react-flow__node.selected {
+  box-shadow: 0 0 0 2px #1890ff;
+}

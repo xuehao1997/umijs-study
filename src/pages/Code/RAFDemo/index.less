@@ -1,0 +1,128 @@
+.raf-demo-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.demo-info {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.demo-info h2 {
+  color: #333;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.demo-info p {
+  color: #666;
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.animate-button {
+  padding: 10px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 15px;
+}
+
+.animate-button.start {
+  background-color: #1890ff;
+  color: white;
+}
+
+.animate-button.start:hover {
+  background-color: #40a9ff;
+}
+
+.animate-button.stop {
+  background-color: #ff4d4f;
+  color: white;
+}
+
+.animate-button.stop:hover {
+  background-color: #ff7875;
+}
+
+.demo-content {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.demo-column {
+  flex: 1;
+  max-width: 400px;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 5%);
+}
+
+.demo-column h3 {
+  color: #333;
+  font-size: 20px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.description {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.animation-canvas {
+  width: 100%;
+  height: 200px;
+  border: 1px solid #eee;
+  border-radius: 4px;
+  margin-top: 20px;
+  background-color: #f0f0f0;
+}
+
+.advantages {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #fafafa;
+  border-radius: 4px;
+}
+
+.advantages h4 {
+  color: #333;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.advantages ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.advantages li {
+  margin-bottom: 5px;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .demo-content {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .demo-column {
+    width: 100%;
+    max-width: none;
+  }
+}
