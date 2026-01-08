@@ -1,9 +1,7 @@
 import { defineConfig } from '@umijs/max';
 
 export default defineConfig({
-  plugins: [
-    './plugins/print-bundle-info.js', // 👈 注册本地插件
-  ],
+  plugins: ['./plugins/print-bundle-info.js'],
   antd: {},
   access: {},
   model: {},
@@ -21,25 +19,21 @@ export default defineConfig({
       name: '首页',
       path: '/home',
       component: './Home',
-      
     },
     {
       name: '权限演示',
       path: '/access',
       component: './Access',
-      
     },
     {
       name: ' CRUD 示例',
       path: '/table',
       component: './Table',
-      
     },
     {
       name: ' TS 示例',
       path: '/ts',
       component: './ts-page',
-      
     },
     {
       name: '手撕代码',
@@ -60,9 +54,13 @@ export default defineConfig({
           path: '/code/dify',
           component: './Code/Dify',
         },
+        {
+          name: '跨组件数据传递',
+          path: '/code/context-demo',
+          component: './Code/ContextDemo',
+        },
       ],
     },
   ],
   npmClient: 'pnpm',
 });
-

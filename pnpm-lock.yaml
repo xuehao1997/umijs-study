@@ -8916,7 +8916,7 @@ snapshots:
       '@umijs/babel-preset-umi': 4.6.8
       '@umijs/bundler-utils': 4.6.8
       '@umijs/case-sensitive-paths-webpack-plugin': 1.0.1
-      '@umijs/mfsu': 4.6.8
+      '@umijs/': 4.6.8
       '@umijs/react-refresh-webpack-plugin': 0.5.11(@types/webpack@5.28.5)(react-refresh@0.14.0)(type-fest@1.4.0)(webpack@5.104.0)
       '@umijs/utils': 4.6.8
       cors: 2.8.5
