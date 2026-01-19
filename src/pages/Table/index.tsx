@@ -11,6 +11,7 @@ import { Button, Divider, Drawer, message } from 'antd';
 import React, { useRef, useState } from 'react';
 import CreateForm from './components/CreateForm';
 import UpdateForm, { FormValueType } from './components/UpdateForm';
+import isEqual from 'lodash/isEqual';
 
 const { addUser, queryUserList, deleteUser, modifyUser } =
   services.UserController;
@@ -267,4 +268,6 @@ const TableList: React.FC<unknown> = () => {
   );
 };
 
-export default TableList;
+export default React.memo(TableList, (prevProps, nextProps) => {
+  return isEqual(prevProps, nextProps);
+});

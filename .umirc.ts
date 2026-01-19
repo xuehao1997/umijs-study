@@ -59,6 +59,16 @@ export default defineConfig({
           path: '/code/context-demo',
           component: './Code/ContextDemo',
         },
+        {
+          name: '虚拟列表',
+          path: '/code/virtual-list',
+          component: './Code/VirtualList',
+        },
+        {
+          name: 'Redux使用',
+          path: '/code/redux-demo',
+          component: './Code/ReduxDemo',
+        },
       ],
     },
   ],

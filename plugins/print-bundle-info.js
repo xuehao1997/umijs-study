@@ -12,7 +12,7 @@ module.exports = (api) => {
     }
 
     const outputPath = stats.compilation.outputOptions.path;
-    console.log('\n✅ Build completed!');
+    console.log('umijs自定义插件编写\n✅ Build completed!');
     console.log(`📦 Output directory: ${outputPath}\n`);
 
     // 获取所有生成的 assets（即打包后的文件）
